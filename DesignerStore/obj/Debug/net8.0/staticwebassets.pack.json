@@ -1,0 +1,381 @@
+{
+  "Files": [
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\DesignerStore.bundle.scp.css",
+      "PackagePath": "staticwebassets\\DesignerStore.bundle.scp.css"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\images\\1ebed990-da11-4f43-a861-2dca5f924d44_paf0156010_blk_00 (1).webp",
+      "PackagePath": "staticwebassets\\images\\1ebed990-da11-4f43-a861-2dca5f924d44_paf0156010_blk_00 (1).webp"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\images\\28699354-8638-45b5-91ad-d26fd019182d_Screenshot_3.png",
+      "PackagePath": "staticwebassets\\images\\28699354-8638-45b5-91ad-d26fd019182d_Screenshot_3.png"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\images\\2cfd5de7-8988-4895-9945-7353e61df6de_Screenshot_1.png",
+      "PackagePath": "staticwebassets\\images\\2cfd5de7-8988-4895-9945-7353e61df6de_Screenshot_1.png"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\images\\449691c0-d496-44ca-bfed-8968a13ef0dc_paf0156010_blk_00 (1).webp",
+      "PackagePath": "staticwebassets\\images\\449691c0-d496-44ca-bfed-8968a13ef0dc_paf0156010_blk_00 (1).webp"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\images\\5814dee9-d2fc-44cb-aa36-a42ea7eb30e4_zip1.png",
+      "PackagePath": "staticwebassets\\images\\5814dee9-d2fc-44cb-aa36-a42ea7eb30e4_zip1.png"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\images\\7be98092-4dbe-4fcb-a898-0ffb7053b2e4_449691c0-d496-44ca-bfed-8968a13ef0dc_paf0156010_blk_00 (1).webp",
+      "PackagePath": "staticwebassets\\images\\7be98092-4dbe-4fcb-a898-0ffb7053b2e4_449691c0-d496-44ca-bfed-8968a13ef0dc_paf0156010_blk_00 (1).webp"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\images\\8827fe46-7d11-4930-98b2-97f47d0c8947_zip1.png",
+      "PackagePath": "staticwebassets\\images\\8827fe46-7d11-4930-98b2-97f47d0c8947_zip1.png"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\images\\93709416-005a-424a-934c-de5da4ac977f_long1.png",
+      "PackagePath": "staticwebassets\\images\\93709416-005a-424a-934c-de5da4ac977f_long1.png"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\images\\Screenshot_1.png",
+      "PackagePath": "staticwebassets\\images\\Screenshot_1.png"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\images\\Screenshot_2.png",
+      "PackagePath": "staticwebassets\\images\\Screenshot_2.png"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\images\\Screenshot_3.png",
+      "PackagePath": "staticwebassets\\images\\Screenshot_3.png"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\images\\Screenshot_4.png",
+      "PackagePath": "staticwebassets\\images\\Screenshot_4.png"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\images\\Screenshot_5.png",
+      "PackagePath": "staticwebassets\\images\\Screenshot_5.png"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\images\\Screenshot_6.png",
+      "PackagePath": "staticwebassets\\images\\Screenshot_6.png"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\images\\a2fbcb53-2548-46cd-9f9e-6fd832cb8fa2_Screenshot_4.png",
+      "PackagePath": "staticwebassets\\images\\a2fbcb53-2548-46cd-9f9e-6fd832cb8fa2_Screenshot_4.png"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\images\\ae4c3039-1805-405f-82fc-ff1bc13dfc3f_tshirt.png",
+      "PackagePath": "staticwebassets\\images\\ae4c3039-1805-405f-82fc-ff1bc13dfc3f_tshirt.png"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\images\\banner.mp4",
+      "PackagePath": "staticwebassets\\images\\banner.mp4"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\images\\birds.gif",
+      "PackagePath": "staticwebassets\\images\\birds.gif"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\images\\e8996566-2cbc-4fea-898f-ec61c315cf68_Screenshot_2.png",
+      "PackagePath": "staticwebassets\\images\\e8996566-2cbc-4fea-898f-ec61c315cf68_Screenshot_2.png"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\images\\fd9108c1-3996-447e-a06b-1c732856e37a_long1.png",
+      "PackagePath": "staticwebassets\\images\\fd9108c1-3996-447e-a06b-1c732856e37a_long1.png"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\images\\logo.jpg",
+      "PackagePath": "staticwebassets\\images\\logo.jpg"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\images\\logo2.jpg",
+      "PackagePath": "staticwebassets\\images\\logo2.jpg"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\images\\long1.png",
+      "PackagePath": "staticwebassets\\images\\long1.png"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\images\\products\\2250e91e-b6da-40ca-8bbd-510fd1cfbc9b_Screenshot_5.png",
+      "PackagePath": "staticwebassets\\images\\products\\2250e91e-b6da-40ca-8bbd-510fd1cfbc9b_Screenshot_5.png"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\images\\products\\31b2e738-3f54-4524-94d1-8105b73d2d81_Screenshot_6.png",
+      "PackagePath": "staticwebassets\\images\\products\\31b2e738-3f54-4524-94d1-8105b73d2d81_Screenshot_6.png"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\images\\products\\385c2e8c-113e-482b-9592-195f0eff03dc_Screenshot_6.png",
+      "PackagePath": "staticwebassets\\images\\products\\385c2e8c-113e-482b-9592-195f0eff03dc_Screenshot_6.png"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\images\\products\\b93c1b99-92c3-4918-8f4a-bbc69645e235_Screenshot_5.png",
+      "PackagePath": "staticwebassets\\images\\products\\b93c1b99-92c3-4918-8f4a-bbc69645e235_Screenshot_5.png"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\images\\tshirt.png",
+      "PackagePath": "staticwebassets\\images\\tshirt.png"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\images\\zip1.png",
+      "PackagePath": "staticwebassets\\images\\zip1.png"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "D:\\study\\MyProjects\\DesignerStore\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.DesignerStore.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.DesignerStore.props",
+      "PackagePath": "build\\DesignerStore.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.DesignerStore.props",
+      "PackagePath": "buildMultiTargeting\\DesignerStore.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.DesignerStore.props",
+      "PackagePath": "buildTransitive\\DesignerStore.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

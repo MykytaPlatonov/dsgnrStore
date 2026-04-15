@@ -1,0 +1,39 @@
+﻿@model IEnumerable<DesignerStore.Models.Product>
+
+<div class="position-relative mb-5" style="height: 60vh; overflow: hidden; background-color: #111;">
+    <video autoplay loop muted playsinline class="w-100 h-100" style="object-fit: cover; opacity: 0.7;">
+        <source src="/images/banner.mp4" type="video/mp4">
+    </video>
+    <div class="position-absolute top-50 start-50 translate-middle text-center w-100">
+        <h1 class="text-white display-4" style="font-weight: 300; letter-spacing: 10px; text-transform: uppercase;">
+            @(ViewData["CurrentCategory"] ?? "NEW ARRIVALS")
+        </h1>
+    </div>
+</div>
+
+@if (!Model.Any())
+{
+    <div class="text-center py-5">
+        <h3 style="font-weight: 300; letter-spacing: 2px;">Слідкуйте за новими колекціями</h3>
+        <a asp-action="Index" class="btn btn-outline-dark mt-3 rounded-0">Повернутися до всіх товарів</a>
+    </div>
+}
+else
+{
+    <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-5 mb-5">
+        @foreach (var item in Model)
+        {
+            <div class="col">
+                <div class="card product-card h-100 shadow-sm border-0">
+                    <img src="@item.ImageUrl" class="card-img-top" style="height: 450px; object-fit: cover;">
+                    <div class="card-body text-center">
+                        <h5 style="font-weight: 400; letter-spacing: 1px;">@item.Name</h5>
+                        <p class="text-muted small">@item.Category</p> 
+                        <p class="text-dark fw-bold">@item.Price грн</p>
+                        <a asp-action="Details" asp-route-id="@item.Id" class="btn btn-dark rounded-0 w-100 py-2 text-uppercase" style="letter-spacing: 1px; font-size: 0.8rem;">Детальніше</a>
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+}

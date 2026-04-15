@@ -1,0 +1,93 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&display=swap');
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #FAFAFA; 
+    color: #111;
+}
+
+/* Мінімалістичні картки товарів */
+.product-card {
+    border: none;
+    background: transparent;
+    transition: transform 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-5px); /* Легке підняття при наведенні */
+}
+
+/* Кнопки */
+.btn-designer {
+    background-color: #111;
+    color: #fff;
+    border-radius: 0; /* Кути */
+    padding: 10px 24px;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+    transition: background 0.3s;
+}
+
+.btn-designer:hover {
+    background-color: #555;
+    color: #fff;
+}
+
+/* Шапка */
+.navbar {
+    border-bottom: 1px solid #eaeaea;
+    background-color: #fff !important;
+}
+
+.navbar-brand {
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+/* Стилі для посилань категорій */
+.category-link {
+  color: #555;
+  text-decoration: none;
+  text-transform: uppercase;
+  position: relative;
+  padding-bottom: 4px;
+  transition: color 0.3s ease;
+}
+
+/* Анімована лінія підкреслення */
+.category-link::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: 0;
+  left: 0;
+  background-color: #111; /* Колір */
+  transition: width 0.3s ease;
+}
+
+/* При наведенні курсору та для активної категорії лінія розтягується */
+.category-link:hover::after,
+.category-link.active::after {
+  width: 100%;
+}
+
+/* Зміна кольору тексту для активної категорії */
+.category-link:hover,
+.category-link.active {
+  color: #111;
+  font-weight: 600;
+}
+
+html {
+  position: static !important;
+}
+body {
+  margin-bottom: 0 !important;
+}
+.footer {
+  position: static !important;
+  line-height: normal !important;
+}

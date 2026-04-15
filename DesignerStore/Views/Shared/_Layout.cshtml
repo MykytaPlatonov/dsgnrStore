@@ -1,0 +1,130 @@
+﻿@using Microsoft.AspNetCore.Identity
+@inject SignInManager<IdentityUser> SignInManager
+@using Microsoft.AspNetCore.Http
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - E L A R I U M</title>
+    
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/DesignerStore.styles.css" asp-append-version="true" />
+</head>
+<body class="d-flex flex-column min-vh-100">
+    <header>
+        <nav class="navbar navbar-expand-sm navbar-light bg-white mb-4 py-3 border-bottom">
+            <div class="container-fluid px-4 px-xl-5">
+                <a class="navbar-brand d-flex align-items-center" asp-area="" asp-controller="Home" asp-action="Index" style="font-weight: 600; letter-spacing: 3px;">
+                    <img src="/images/logo.jpg" alt="Logo" style="height: 80px; width: auto; margin-right: 10px; border-radius: 50%;">
+                    E L A R I U M
+                </a>
+                
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target=".navbar-collapse" aria-controls="navbarSupportedContent"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                
+                <div class="navbar-collapse collapse d-sm-inline-flex justify-content-end">
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link text-dark text-uppercase px-3" style="font-size: 0.8rem; letter-spacing: 1px;" 
+                               asp-area="" asp-controller="Home" asp-action="Index">Колекція</a>
+                        </li>
+                        
+                        @if (SignInManager.IsSignedIn(User) && User.IsInRole("Admin"))
+                        {
+                            <li class="nav-item">
+                                <a class="nav-link text-danger fw-bold text-uppercase px-3" style="font-size: 0.8rem; letter-spacing: 1px;" 
+                                   asp-area="" asp-controller="Products" asp-action="Index">Адмін (Товари)</a>
+                            </li>
+                        }
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        
+        <div class="border-bottom py-2 bg-light">
+            <div class="container-fluid px-4 px-xl-5 d-flex flex-wrap justify-content-between align-items-center">
+                
+                <div class="d-flex gap-4 overflow-auto" style="white-space: nowrap; font-size: 0.85rem;">
+                    @{ var currentCat = ViewData["CurrentCategory"] as string; }
+                    
+                    <a asp-controller="Home" asp-action="Index" asp-route-category="" class="category-link @(string.IsNullOrEmpty(currentCat) ? "active" : "")">Всі новинки</a>
+                    <a asp-controller="Home" asp-action="Index" asp-route-category="Джинси" class="category-link @(currentCat == "Джинси" ? "active" : "")">Джинси</a>
+                    <a asp-controller="Home" asp-action="Index" asp-route-category="Штани" class="category-link @(currentCat == "Штани" ? "active" : "")">Штани</a>
+                    <a asp-controller="Home" asp-action="Index" asp-route-category="Худі" class="category-link @(currentCat == "Худі" ? "active" : "")">Худі</a>
+                    <a asp-controller="Home" asp-action="Index" asp-route-category="Футболки" class="category-link @(currentCat == "Футболки" ? "active" : "")">Футболки</a>
+                    <a asp-controller="Home" asp-action="Index" asp-route-category="Лонгсліви" class="category-link @(currentCat == "Лонгсліви" ? "active" : "")">Лонгсліви</a>
+                    <a asp-controller="Home" asp-action="Index" asp-route-category="Куртки" class="category-link @(currentCat == "Куртки" ? "active" : "")">Куртки</a>
+                </div>
+                
+                <div class="d-flex align-items-center gap-3 mt-2 mt-sm-0">
+                    
+                    @if (SignInManager.IsSignedIn(User))
+                    {
+                        <form class="m-0" asp-area="Identity" asp-page="/Account/Logout" asp-route-returnUrl="@Url.Action("Index", "Home", new { area = "" })" method="post">
+                            <button type="submit" class="btn btn-sm btn-outline-danger rounded-0" style="height: 31px;">Вийти</button>
+                        </form>
+                    }
+                    else
+                    {
+                        <div class="d-flex gap-2">
+                            <a href="/Identity/Account/Login" class="btn btn-sm rounded-0 bg-white text-dark border border-dark text-decoration-none" style="height: 31px; line-height: 1.2;">Вхід</a>
+                            <a href="/Identity/Account/Register" class="btn btn-sm rounded-0 bg-dark text-white border border-dark text-decoration-none" style="height: 31px; line-height: 1.2;">Реєстрація</a>
+                        </div>
+                    }
+
+                    <form asp-controller="Home" asp-action="Index" method="get" class="d-flex m-0" style="width: 250px;">
+                        <input type="text" name="searchString" class="form-control form-control-sm rounded-0 border-dark" placeholder="Пошук..." style="border-right: none;">
+                        <button type="submit" class="btn btn-sm btn-dark rounded-0 px-3">🔎︎</button>
+                    </form>
+
+                    @{
+                        int cartCount = 0;
+                        var cartJson = Context.Session.GetString("Cart");
+                        if (!string.IsNullOrEmpty(cartJson))
+                        {
+                            var cart = System.Text.Json.JsonSerializer.Deserialize<List<DesignerStore.Models.CartItem>>(cartJson);
+                            cartCount = cart?.Sum(c => c.Quantity) ?? 0;
+                        }
+                    }
+                    <a asp-controller="Cart" asp-action="Index" class="btn btn-outline-dark btn-sm rounded-0 position-relative d-flex align-items-center" style="height: 31px;">
+                        🛒
+                        @if (cartCount > 0)
+                        {
+                            <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger" style="font-size: 0.65rem; padding: 0.35em 0.5em;">
+                                @cartCount
+                            </span>
+                        }
+                    </a>
+
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="container-fluid px-4 px-xl-5 flex-grow-1 d-flex flex-column mt-4">
+        <main role="main" class="pb-3 flex-grow-1">
+            @RenderBody()
+        </main>
+    </div>
+
+    <footer class="border-top footer text-muted bg-white py-4 mt-auto">
+        <div class="container-fluid px-4 px-xl-5 text-center">
+            <span style="font-size: 0.8rem; letter-spacing: 1px;">&copy; 2026 - E L A R I U M - DESIGNER STORE - MYKYTA PLATONOV -  <a asp-area="" asp-controller="Home" asp-action="Privacy" class="text-decoration-none text-dark">Конфіденційність</a></span>
+        </div>
+    </footer>
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

@@ -1,0 +1,131 @@
+@model DesignerStore.Models.Product
+
+<div class="container mt-5">
+    <div class="row">
+        
+        <div class="col-md-6 mb-4">
+            <div class="d-flex">
+                
+                <div class="d-flex flex-column me-3 gallery-thumbnails" style="gap: 10px; width: 80px;">
+                    
+                    <img src="@Model.ImageUrl" class="img-thumbnail rounded-0 preview-img active-preview" 
+                         style="cursor: pointer; object-fit: cover; height: 100px; width: 80px;" 
+                         onclick="changeImage('@Model.ImageUrl', this)">
+
+                    @if (Model.Images != null && Model.Images.Any())
+                    {
+                        @foreach (var img in Model.Images)
+                        {
+                            <img src="@img.Url" class="img-thumbnail rounded-0 preview-img" 
+                                 style="cursor: pointer; object-fit: cover; height: 100px; width: 80px;" 
+                                 onclick="changeImage('@img.Url', this)">
+                        }
+                    }
+                </div>
+
+                <div id="image-zoom-container" class="flex-grow-1 border position-relative" 
+                     style="overflow: hidden; cursor: crosshair; background-color: #f8f9fa; height: 80vh;">
+                    <img id="main-product-image" src="@Model.ImageUrl" class="img-fluid w-100 h-100" 
+                         style="object-fit: contain; transition: transform 0.1s ease;">
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-5 offset-md-1">
+            <h1 class="mb-4" style="font-weight: 300; letter-spacing: 2px;">@Model.Name</h1>
+            <h3 class="mb-4" style="font-weight: 400;">@Model.Price грн</h3>
+            
+            <p class="text-muted mb-5" style="line-height: 1.8;">
+                @Model.Description
+            </p>
+
+            <form asp-controller="Cart" asp-action="AddToCart" method="post">
+                <input type="hidden" name="productId" value="@Model.Id" />
+                
+                <div class="mb-4">
+                    <label class="form-label text-uppercase small" style="letter-spacing: 1px;">Виберіть розмір</label>
+                    <select name="size" class="form-select border-0 border-bottom rounded-0 px-0" required>
+                        @if (!string.IsNullOrEmpty(Model.Sizes))
+                        {
+                            @foreach (var size in Model.Sizes.Split(','))
+                            {
+                                <option value="@size.Trim()">@size.Trim()</option>
+                            }
+                        }
+                    </select>
+                </div>
+
+                <button type="submit" class="btn btn-dark w-100 py-3 rounded-0 text-uppercase mt-3" style="letter-spacing: 2px;">
+                    Додати в кошик
+                </button>
+            </form>
+            
+            <div class="mt-4 small text-muted">
+                <p>● Безкоштовна доставка від 5000 грн</p>
+                <p>● Повернення протягом 14 днів</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    /* Стиль для неактивних мініатюр */
+    .preview-img {
+        opacity: 0.6;
+        transition: 0.3s;
+        border: 1px solid #ddd;
+        padding: 2px;
+    }
+    
+    /* Стиль при наведенні та для активної мініатюри */
+    .preview-img:hover, .active-preview {
+        opacity: 1;
+        border-color: #000;
+        background-color: #eee;
+    }
+
+    /* Ховаємо скроллбар у колонці мініатюр, якщо фоток багато */
+    .gallery-thumbnails {
+        overflow-y: auto;
+        max-height: 80vh; /* Щоб колонка не була довшою за велике фото */
+    }
+    .gallery-thumbnails::-webkit-scrollbar {
+        width: 0px;
+        background: transparent;
+    }
+</style>
+
+<script>
+    // Функція для зміни головного фото при кліку на мініатюру
+    function changeImage(url, element) {
+        // 1. Знаходимо головне фото і змінюємо його джерело (src)
+        const mainImg = document.getElementById('main-product-image');
+        mainImg.src = url;
+
+        // 2. Прибираємо активну рамку з усіх мініатюр
+        document.querySelectorAll('.preview-img').forEach(img => img.classList.remove('active-preview'));
+        
+        // 3. Додаємо активну рамку тій мініатюрі, на яку клікнули
+        element.classList.add('active-preview');
+    }
+
+    // КОД ДЛЯ ЕФЕКТУ ЗУМУ (ЛУПИ)
+    const container = document.getElementById('image-zoom-container');
+    const img = document.getElementById('main-product-image');
+
+    container.addEventListener('mousemove', (e) => {
+        const rect = container.getBoundingClientRect();
+        const x = e.clientX - rect.left;
+        const y = e.clientY - rect.top;
+        
+        // Масштабуємо та зсуваємо центр трансформації за курсором
+        img.style.transformOrigin = `${(x / rect.width) * 100}% ${(y / rect.height) * 100}%`;
+        img.style.transform = 'scale(2.5)'; // Сила зуму (2.5 рази)
+    });
+
+    container.addEventListener('mouseleave', () => {
+        // Повертаємо фото до нормального стану, коли курсор іде геть
+        img.style.transformOrigin = 'center center';
+        img.style.transform = 'scale(1)';
+    });
+</script>
